@@ -21,22 +21,17 @@ I like building fun and useful stuff, from voice assistants to Android apps. I'm
 
 <img src="snow-projects.svg" width="100%" alt="Selected work" />
 
-### 🤖 [Aether](https://github.com/xivisizvm/Aether)
+### [Aether](https://github.com/xivisizvm/Aether)
 A JARVIS-inspired voice assistant with local LLMs, Windows automation and memory.
 
 `Python` `Ollama` `Gradio` `Voice`
 
-### 🧩 [Stickit](https://github.com/xivisizvm/Stickit)
+### [Stickit](https://github.com/xivisizvm/Stickit)
 An Android app that turns photos into WhatsApp and Instagram stickers, with automatic background removal.
 
 `Kotlin` `Android`
 
-### 🎧 [wrapped-twin](https://github.com/xivisizvm/wrapped-twin)
-Find your Spotify Wrapped twin.
-
-`HTML`
-
-### 🔐 [myvault](https://github.com/xivisizvm/myvault)
+### [myvault](https://github.com/xivisizvm/myvault)
 A simple encrypted password vault.
 
 `C`
