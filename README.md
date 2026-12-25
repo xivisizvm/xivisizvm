@@ -1,20 +1,72 @@
-<div align="center"><img src="snow-banner.gif" width="100%" alt="Sooryajith K" /></div><img src="snow-about.gif" width="100%" alt="About me" />Hey, I'm Sooryajith K ("xivisizvm"), a vibecoder who likes building fun and useful stuff.
+<div align="center">
 
-<img src="snow-languages.gif" width="100%" alt="Languages" /><div align="center"><img src="https://skillicons.dev/icons?i=python,java,kotlin,c,html" alt="Python, Java, Kotlin, C, HTML" /></div><img src="snow-projects.gif" width="100%" alt="My repositories" /><div align="center"><a href="https://github.com/xivisizvm/Aether">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=xivisizvm&repo=Aether&theme=transparent&hide_border=true" width="48%" alt="Aether repository" />
-</a>
-<a href="https://github.com/xivisizvm/Stickit">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=xivisizvm&repo=Stickit&theme=transparent&hide_border=true" width="48%" alt="Stickit repository" />
-</a>
-<a href="https://github.com/xivisizvm/myvault">
-  <img src="https://github-readme-stats.vercel.app/api/pin/?username=xivisizvm&repo=myvault&theme=transparent&hide_border=true" width="48%" alt="MyVault repository" />
-</a><br/><a href="https://github.com/xivisizvm?tab=repositories">
-  ❄️ **EXPLORE ALL MY REPOSITORIES**
-</a></div><img src="snow-strengths.gif" width="100%" alt="Strengths" />Data Structures and Algorithms (DSA), problem solving, and building things.
+<img src="snow-banner.gif" width="100%" alt="Sooryajith K" />
 
-<img src="snow-activity.gif" width="100%" alt="GitHub activity" /><div align="center"><img src="https://ghchart.rshah.org/9db8ff/xivisizvm" width="100%" alt="GitHub contribution graph" /><img src="https://streak-stats.demolab.com?user=xivisizvm&background=11131d&ring=9db8ff&fire=ffffff&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=9db8ff&sideLabels=9db8ff&dates=9ba3b8&hide_border=true" alt="GitHub streak" /></div><img src="snow-connect.svg" width="100%" alt="Connect with me" /><div align="center"><a href="https://github.com/xivisizvm"><img src="snow-github.svg" width="200" alt="GitHub" /></a>
-<a href="https://www.linkedin.com/in/sooryajith-k-804422422"><img src="snow-linkedin.svg" width="200" alt="LinkedIn" /></a>
-<a href="https://discord.com/users/1083403788892774420"><img src="snow-discord.svg" width="200" alt="Discord" /></a>
-<a href="https://www.instagram.com/uncannynerd/"><img src="snow-instagram.svg" width="200" alt="Instagram" /></a>
+# Hello, I'm Sooryajith K
 
-<img src="snow-footer.gif" width="100%" alt="See you around" /></div>
+### BSc Computer Science | Vibecoder | DSA
+
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=900&color=C8C3DD&center=true&vCenter=true&width=420&lines=Building+AI+assistants;Making+Android+apps;Solving+DSA+problems" alt="Typing intro" />
+
+<a href="https://github.com/xivisizvm"><img src="snow-github.svg" width="160" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/sooryajith-k-804422422"><img src="snow-linkedin.svg" width="160" alt="LinkedIn" /></a>
+<a href="https://discord.com/users/1083403788892774420"><img src="snow-discord.svg" width="160" alt="Discord" /></a>
+<a href="https://www.instagram.com/uncannynerd/"><img src="snow-instagram.svg" width="160" alt="Instagram" /></a>
+
+</div>
+
+<img src="snow-about.svg" width="100%" alt="About me" />
+
+I like building fun and useful stuff, from voice assistants to Android apps. I'm into programming languages, Data Structures and Algorithms, and problem solving.
+
+<img src="snow-projects.svg" width="100%" alt="Selected work" />
+
+### 🤖 [Aether](https://github.com/xivisizvm/Aether)
+A JARVIS-inspired voice assistant with local LLMs, Windows automation and memory.
+
+`Python` `Ollama` `Gradio` `Voice`
+
+### 🧩 [Stickit](https://github.com/xivisizvm/Stickit)
+An Android app that turns photos into WhatsApp and Instagram stickers, with automatic background removal.
+
+`Kotlin` `Android`
+
+### 🎧 [wrapped-twin](https://github.com/xivisizvm/wrapped-twin)
+Find your Spotify Wrapped twin.
+
+`HTML`
+
+### 🔐 [myvault](https://github.com/xivisizvm/myvault)
+A simple encrypted password vault.
+
+`C`
+
+<img src="snow-languages.svg" width="100%" alt="Toolkit" />
+
+<div align="center">
+
+**Languages**
+
+<img src="https://skillicons.dev/icons?i=python,java,kotlin,c,html" alt="Python, Java, Kotlin, C, HTML" />
+
+**Tools**
+
+<img src="https://skillicons.dev/icons?i=androidstudio,git,github" alt="Android Studio, Git, GitHub" />
+
+</div>
+
+<img src="snow-activity.svg" width="100%" alt="Activity" />
+
+<div align="center">
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=xivisizvm&theme=tokyonight" width="100%" alt="Contribution graph" />
+
+<img src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=xivisizvm&theme=tokyonight" alt="GitHub stats" />
+
+<img src="https://streak-stats.demolab.com?user=xivisizvm&background=2b2540&ring=c8c3dd&fire=ffff55&currStreakNum=ffffff&sideNums=ffffff&currStreakLabel=ffff55&sideLabels=ffff55&dates=aaa4c4&hide_border=true" alt="GitHub streak" />
+
+<img src="https://raw.githubusercontent.com/xivisizvm/xivisizvm/output/snake.svg" width="100%" alt="Contribution snake" />
+
+<img src="snow-footer.svg" width="100%" alt="See you around" />
+
+</div>
